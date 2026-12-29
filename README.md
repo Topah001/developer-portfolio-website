@@ -1,17 +1,19 @@
-﻿# Developer Portfolio Website
+# Patrick Gichohi's portfolio
 
-A polished, responsive static portfolio template built with plain HTML, CSS, and JavaScript. No build step or dependencies are required.
+A one-page portfolio in plain HTML, CSS and JavaScript. It needs no build step.
 
-## Run locally
+Open `index.html` in a browser to see it.
 
-Open `index.html` in a modern browser, or serve this directory with any static web server.
+## Change it
 
-## Personalize before publishing
+- Text and project links are in `index.html`.
+- Colours and layout are in `styles.css`.
+- `tracker.jpg` is the picture of StudyForge.
 
-All work descriptions, skill chips, availability status, and the email address are examples. Replace them with accurate information about yourself. The example projects are intentionally labeled and do not claim to represent your work. Do not publish the placeholder email as a real contact address.
+## Check it
 
-## Checks
+```powershell
+powershell -File tests/smoke-check.ps1
+```
 
-- Open `index.html` and inspect desktop and mobile layouts.
-- Use the navigation menu at a narrow viewport and test keyboard access.
-- Check links and replace all template fields.
+This looks for missing parts and leftover template text.
